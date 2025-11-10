@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UNL Task - Individual Employee Synopsis</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <div class="container">
+        <div class="search">
+            <div class="lists">
+                <label for="selectYear" id="selectYearLabel">Select Year</label>
+                <select id="selectYear" onchange="hideInfo()"></select>
+                <label for="employeeName" id="selectEmployeeLabel">Select Employee: </label>
+                <select id="selectEmployee" onchange="hideInfo()"></select>
+            </div>
+            <div class="buttons">
+                <button id="linkBtn" type="button" onclick="getPollUrl()">
+                    Get Link
+                </button>
+                <button id="resultBtn" type="button" onclick="loadEmployeeResult()">
+                    Get Poll Results
+                </button>
+            </div>
+        </div>
+        <div class="poll-url">
+            <textarea class="hidden-element" id="msg"></textarea>
+        </div>
+        <div class="hidden-element" id="results">
+            <h1>Employee</h1>
+            <div>
+                <label id="fullName" type="text" />
+            </div>
+            <div>
+                <label id="averageRating" typeof="text" />
+            </div>
+            <h2>Poll Questions</h2>
+            <p>Please enter a value for each question:</p>
+            <p>1 (strongly disagree) 2 (disagree) 3 (neutral) 4 (agree) 5 (strongly agree)</p>
+            <form id="pollForm">
+                <div id="questions">
+                    <label id="questionList" />
+                </div>
+                <div>
+                    <p>Please provide any additional comments:</p>
+                    <textarea id="comment" readonly></textarea>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="js/utils.js"></script>
+    <script src="js/onload_dashboard.js"></script>
+</body>
+</html>

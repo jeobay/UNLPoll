@@ -1,0 +1,145 @@
+:root {
+    --max-width: 720px;
+    --accent: #0066cc;
+    --muted: #666;
+    --bg: #f7f9fb;
+}
+
+input:invalid {
+    border: 2px dashed red;
+}
+
+body {
+    font-family: Segoe UI, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    margin: 0;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--max-width);
+    background: #fff;
+    padding: 20px 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(10,10,10,0.06);
+}
+
+/* Center the contents of .search both horizontally and vertically (within its flow),
+   and keep internal groups responsive */
+.search {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* horizontal center */
+    justify-content: center; /* vertical center if there is extra height */
+    gap: 12px;
+    padding: 12px 0;
+}
+
+.lists {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap; /* keeps selects on small screens */
+}
+
+.lists label {
+    margin-right: 6px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    padding: 0;
+    margin-top: 12px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-weight: bold;
+}
+
+p.lead {
+    margin: 0 0 18px 0;
+    color: var(--muted);
+    font-size: .95rem;
+}
+
+form > .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+form label {
+    display: block;
+    font-size: .85rem;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+input[type="number"] {
+    width: 5%;
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #d7dbe0;
+    border-radius: 6px;
+    font-size: .95rem;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+.poll-url {
+    width: 100%;
+    display: inline-block;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+    align-items: center;
+}
+
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: .95rem;
+    margin-bottom: 20px;
+}
+
+button.primary {
+    background: var(--accent);
+    color: #fff;
+}
+
+button.ghost {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid #d7dbe0;
+}
+
+hr {
+    margin-bottom: 20px;
+}
+
+#errorMessage {
+    color: red;
+    border-width: 2px;
+    border-color: red;
+}
+
+.hidden-element {
+    display: none;
+}

@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UNL Task - Simple Form</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Employee</h1>
+
+        <div>
+            <label id="fullName" type="text" />
+        </div>
+        <h2>Poll Questions</h2>
+        <p>Please enter a value for each question:</p>
+        <p>1 (strongly disagree) 2 (disagree) 3 (neutral) 4 (agree) 5 (strongly agree)</p>
+        <form id="pollForm">
+            <div id="questions">
+                <label id="questionList" type="text" />
+            </div>
+            <div>
+                <label for="comment">Please provide any additional comments:</label>
+                <textarea id="comment" rows="2" placeholder="Enter your comments"></textarea>
+            </div>
+            <div>
+                <button id="submitBtn" type="button" onclick="saveAnswers()">
+                    Submit Answers
+                </button>
+            </div>
+        </form>
+        <div>
+            <textarea class="hidden-element" id="errorMessage" rows="2" readonly></textarea>
+        </div>
+        <div class="hide">
+            <label id="myGuid" ></label>
+            <label id="myEmpId"></label>
+            <label id="myYear"></label>
+        </div>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/onload_poll_questions.js"></script>
+    <script src="js/submit.js"></script>
+</body>
+</html>
