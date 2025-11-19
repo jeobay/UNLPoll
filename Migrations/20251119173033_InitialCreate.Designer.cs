@@ -10,7 +10,7 @@ using UNLPoll.Data;
 namespace UNLPoll.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20251106201413_InitialCreate")]
+    [Migration("20251119173033_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
